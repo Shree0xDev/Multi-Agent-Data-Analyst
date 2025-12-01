@@ -177,7 +177,7 @@ opentelemetry-util-http==0.52b1
 orjson==3.10.16
 ormsgpack==1.9.1
 overrides==7.7.0
-packaging==24.2
+packaging==25.0
 pandas==2.2.3
 pandas-stubs==2.2.3.250308
 pandocfilters==1.5.1
